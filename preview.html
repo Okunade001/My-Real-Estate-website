@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Real Estate Website - Preview</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        header {
+            background: linear-gradient(135deg, #0284c7 0%, #075985 100%);
+            color: white;
+            padding: 60px 20px;
+            text-align: center;
+        }
+        h1 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+        }
+        .subtitle {
+            font-size: 1.25rem;
+            opacity: 0.9;
+            margin-bottom: 30px;
+        }
+        .btn {
+            display: inline-block;
+            background: white;
+            color: #0284c7;
+            padding: 12px 30px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: transform 0.2s;
+        }
+        .btn:hover {
+            transform: translateY(-2px);
+        }
+        .instructions {
+            background: #f8f9fa;
+            border-left: 4px solid #0284c7;
+            padding: 20px;
+            margin: 40px 20px;
+            border-radius: 8px;
+        }
+        .instructions h2 {
+            color: #0284c7;
+            margin-bottom: 15px;
+        }
+        .instructions ol {
+            margin-left: 20px;
+            line-height: 2;
+        }
+        .instructions code {
+            background: #e9ecef;
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-family: 'Courier New', monospace;
+        }
+        .note {
+            background: #fff3cd;
+            border: 1px solid #ffc107;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 20px;
+        }
+        .note strong {
+            color: #856404;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>🏠 PremierEstate</h1>
+        <p class="subtitle">Your Real Estate Website is Ready!</p>
+        <a href="#instructions" class="btn">View Instructions</a>
+    </header>
+
+    <div class="container">
+        <div class="instructions" id="instructions">
+            <h2>📖 How to Preview Your Website</h2>
+            <p>Your website is built with Next.js (React framework). Here's how to preview it:</p>
+            
+            <h3 style="margin-top: 30px; color: #0284c7;">Option 1: Using Development Server (Recommended)</h3>
+            <ol>
+                <li>Open a terminal/command prompt in this folder</li>
+                <li>Run: <code>npm install</code> (if not already done)</li>
+                <li>Run: <code>npm run dev</code></li>
+                <li>Open your browser and go to: <code>http://localhost:3000</code></li>
+            </ol>
+
+            <h3 style="margin-top: 30px; color: #0284c7;">Option 2: Build Static Version (For Direct File Preview)</h3>
+            <ol>
+                <li>Open a terminal/command prompt in this folder</li>
+                <li>Run: <code>npm install</code> (if not already done)</li>
+                <li>Run: <code>npm run build</code></li>
+                <li>After build completes, open the <code>out</code> folder</li>
+                <li>Double-click <code>index.html</code> to view in your browser</li>
+            </ol>
+
+            <div class="note" style="margin-top: 30px;">
+                <strong>Note:</strong> The website needs to be built because it uses React components and modern JavaScript. You cannot simply open the source files directly in a browser - they need to be compiled first.
+            </div>
+
+            <h3 style="margin-top: 30px; color: #0284c7;">📁 Project Structure</h3>
+            <ul style="margin-left: 20px; line-height: 2;">
+                <li><code>app/</code> - All page files (Home, Services, Contact, etc.)</li>
+                <li><code>components/</code> - Reusable components (Navbar, Footer, Cards, etc.)</li>
+                <li><code>public/</code> - Images and static assets (add your images here)</li>
+                <li><code>out/</code> - Static build output (created after running <code>npm run build</code>)</li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
